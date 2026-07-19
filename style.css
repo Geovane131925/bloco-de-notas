@@ -1,0 +1,111 @@
+.topo {
+    background: rgb(22, 109, 65);
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+}
+
+.menor2 {
+    background: rgb(22, 109, 65);
+    width: 80%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: left
+}
+
+.menor1 {
+    background-color: rgb(22, 109, 65);
+    width: 60%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    
+}
+
+.caixa {
+    background-color: rgb(22, 109, 65);
+    height: 30px;
+    width: 250px;
+    font-size: 30px;
+    margin-left: 15px;
+    font-family: 'Times New Roman', Times, serif;
+    color: gray;
+    text-align: center;
+    border-radius: 5px;
+}
+.caixa:hover {
+    background: rgb(22, 109, 65);
+    color: azure;
+}
+
+.inteiro {
+    background: white;
+    height: 600px;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.meio {
+    background: beige;
+    height: 90%;
+    width: 95%;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+ .meiomeio {
+    background: beige;
+    height: 90%;
+    width: 95%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+ }
+
+ .meiocima {
+    background: hsl(50, 56%, 91%);
+    height: 70%;
+    width: 95%;
+    margin-top: 15px;
+    border-radius: 10px;
+    flex-direction: column;
+ }
+
+ .meiobaixo {
+    background: beige;
+    height: 20%;
+    width: 95%;
+    margin-top: 10px;
+    display: flex;
+ }
+
+ .form {
+    background: white;
+    height: 95px;
+    width: 80%;
+    /*border-radius: 10px;*/
+    border-color: blue;
+
+ }
+
+ .submit {
+    background: rgb(22, 109, 65);
+    color: white;
+    border-radius: 10px;
+    font-size: 20px;
+    height: 100px;
+    width: 20%;
+ }
+
+ .submit:hover {
+    background: rgb(49, 90, 70)
+ }
